@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">UniMedia</string>
+    <string name="media">Media</string>
+    <string name="widget_description">Album art and playback controls for the active music or podcast app.</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="next">Next track</string>
+    <string name="previous">Previous track</string>
+    <string name="idle">Nothing playing</string>
+    <string name="start">Play some music</string>
+    <string name="enable">Set up UniMedia</string>
+    <string name="access">Tap to connect</string>
+    <string name="preview">Preview · Try the controls</string>
+    <string name="live">Now playing</string>
+    <string name="square">Square</string>
+    <string name="wide">Wide</string>
+    <string name="palette">Button color</string>
+    <string name="artwork">Album art</string>
+    <string name="system">System</string>
+    <string name="connect">Connect your players</string>
+    <string name="explain">Android requires notification access to control other players. UniMedia uses media sessions and never reads notification text.</string>
+    <string name="enabled">Notification access is on</string>
+    <string name="settings">Open notification access</string>
+    <string name="pin">Add to home screen</string>
+    <string name="manual">Touch and hold your home screen, then choose Widgets → UniMedia.</string>
+    <string name="no_settings">Open Settings and search for Notification access.</string>
+    <string name="demo_title">Afterglow</string>
+    <string name="demo_artist">June Atlas</string>
+    <string name="demo_title_blue">Blue Shift</string>
+    <string name="demo_artist_blue">Orbit Club</string>
+    <string name="demo_title_green">Early June</string>
+    <string name="demo_artist_green">Soft Focus</string>
+</resources>
